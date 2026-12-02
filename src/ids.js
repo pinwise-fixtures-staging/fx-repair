@@ -1,7 +1,6 @@
-const uuidv4 = require('uuid/v4');
-const uuidv1 = require('uuid/v1');
+const { v4, v1 } = require('uuid');
 
-const newId = () => uuidv4();
-const newTimeId = () => uuidv1();
+const newId = () => v4();
+const newTimeId = () => v1();
 
 module.exports = { newId, newTimeId };

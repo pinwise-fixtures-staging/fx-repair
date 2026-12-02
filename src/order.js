@@ -1,7 +1,7 @@
-const uuid = require('uuid');
+const { v4 } = require('uuid');
 const { newId } = require('./ids');
 
-// The default export was callable in uuid 3: uuid() made a v4 id.
-const newOrder = (items) => ({ id: newId(), ref: uuid(), items });
+// uuid 14 has no default export; use the named v4 export for random ids.
+const newOrder = (items) => ({ id: newId(), ref: v4(), items });
 
 module.exports = { newOrder };
