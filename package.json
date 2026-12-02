@@ -1,0 +1,11 @@
+{
+  "name": "fx-repair",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "uuid": "3.4.0"
+  }
+}
